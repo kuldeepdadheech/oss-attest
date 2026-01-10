@@ -1,0 +1,15 @@
+{
+  "name": "@oss-attest/cli",
+  "private": true,
+  "bin": {
+    "oss-check": "dist/index.js"
+  },
+  "scripts": {
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@oss-attest/schema": "*",
+    "commander": "^14.0.2",
+    "tweetnacl": "^1.0.3"
+  }
+}

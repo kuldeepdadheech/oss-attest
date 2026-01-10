@@ -1,0 +1,13 @@
+{
+  "name": "@oss-attest/api",
+  "private": true,
+  "scripts": {
+    "dev": "tsx src/server.ts"
+  },
+  "dependencies": {
+    "@oss-attest/schema": "*",
+    "fastify": "^4.25.0",
+    "tweetnacl": "^1.0.3",
+    "zod": "^4.3.5"
+  }
+}

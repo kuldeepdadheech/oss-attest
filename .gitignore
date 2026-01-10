@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+
+# keys / secrets
+keys/
+*.key
+*.pem
+
+# build outputs
+dist/
+build/
+
+# env files
+.env
+.env.*
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS junk
+.DS_Store
