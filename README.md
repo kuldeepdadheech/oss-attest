@@ -97,3 +97,7 @@ We are currently validating whether this model is useful or burdensome for maint
 No adoption, integration, or commitment is expected.
 
 Feedback and critique are welcome.
+
+## License
+
+MIT
